@@ -1,0 +1,426 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\createuser\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\createuser\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\createuser\\createuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\createuser\\createuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\createuser\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\createuser\\createuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\deleteuser\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\deleteuser\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\deleteuser\\deleteuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\deleteuser\\deleteuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\deleteuser\\deleteuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\deleteuser\\deleteuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getallusers\\getallusershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getallusers\\getallusershandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getallusers\\getallusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getallusers\\getallusersquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getallusers\\usersummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getallusers\\usersummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getuser\\getuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getuser\\getuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getuser\\getuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getuser\\getuserquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getuser\\getuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getuser\\getuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\getuser\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\getuser\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\updateuser\\updateduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\updateuser\\updateduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\updateuser\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\updateuser\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\updateuser\\updateuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\updateuser\\updateuserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\features\\users\\updateuser\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\features\\users\\updateuser\\updateuservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|c:\\users\\hasan.ahmadov\\source\\repos\\slicearchitecturedemo\\slicearchitecturedemo\\slicearchitecturedemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AED9D623-E86A-434E-8F28-E8F1927C41A7}|SliceArchitectureDemo\\SliceArchitectureDemo.csproj|solutionrelative:slicearchitecturedemo\\slicearchitecturedemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetAllUsersQuery.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersQuery.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersQuery.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersQuery.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:16:21.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllUsersHandler.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersHandler.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersHandler.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersHandler.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\GetAllUsersHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:18:18.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeleteUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserValidator.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserValidator.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserValidator.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:45:27.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeleteUserHandler.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserHandler.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserHandler.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserHandler.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:39:55.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserCommand.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserCommand.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\DeleteUser\\DeleteUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:39:08.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserValidator.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserValidator.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserValidator.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:20:40.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateUserHandler.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserHandler.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserHandler.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserHandler.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:20:10.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserCommand.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserCommand.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\CreateUser\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:16:14.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:09:46.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:21:36.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserSummaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\UserSummaryDto.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\UserSummaryDto.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\UserSummaryDto.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetAllUsers\\UserSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:17:32.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GetUserHandler.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserHandler.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserHandler.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserHandler.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:13:43.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetUserQuery.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserQuery.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserQuery.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserQuery.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:12:33.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserValidator.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserValidator.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserValidator.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetUser\\GetUserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:14:49.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\UserDto.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\GetUser\\UserDto.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\GetUser\\UserDto.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\GetUser\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:13:00.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdatedUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdatedUserDto.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdatedUserDto.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdatedUserDto.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdatedUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:24:16.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserCommand.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserCommand.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:22:12.608Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateUserHandler.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserHandler.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserHandler.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserHandler.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:27:23.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateUserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserValidator.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserValidator.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserValidator.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Features\\Users\\UpdateUser\\UpdateUserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:37:16.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Models\\User.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Models\\User.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:09:11.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\ValidationBehavior.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\ValidationBehavior.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:35:38.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Program.cs",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\Program.cs",
+              "RelativeToolTip": "SliceArchitectureDemo\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:28:14.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\appsettings.json",
+              "RelativeToolTip": "SliceArchitectureDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T10:37:20.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SliceArchitectureDemo.csproj",
+              "DocumentMoniker": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\SliceArchitectureDemo.csproj",
+              "RelativeDocumentMoniker": "SliceArchitectureDemo\\SliceArchitectureDemo.csproj",
+              "ToolTip": "C:\\Users\\hasan.ahmadov\\source\\repos\\SliceArchitectureDemo\\SliceArchitectureDemo\\SliceArchitectureDemo.csproj",
+              "RelativeToolTip": "SliceArchitectureDemo\\SliceArchitectureDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-21T09:39:36.102Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
